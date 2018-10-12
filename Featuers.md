@@ -1,4 +1,4 @@
-# Featuers
+# Thoth: Featuers
  Description
 
 ***
