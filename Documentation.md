@@ -1,4 +1,4 @@
-# Documentation
+# Thoth: Documentation
 Description
 ***
 
