@@ -5,7 +5,7 @@ Description
 ### Class Diagram
 **1. Domain**
 
-![Class Diagram of Domain](https://github.com/ProjetoESE/Thoth/blob/master/docs/diagram-class-domain.png)
+![Class Diagram of Domain](https://github.com/ProjetoESE/Thoth/blob/master/docs/img-wiki/diagram-class-domain.png)
 
 **1.1 Abstract Class:**
 * Class Question:
