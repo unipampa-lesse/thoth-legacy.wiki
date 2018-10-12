@@ -3,7 +3,7 @@
 Description
 
 ***
-### [Featuers](https://github.com/ProjetoESE/SRT/wiki/Featuers)   
-### [Documentation](https://github.com/ProjetoESE/SRT/wiki/Documentation)
+### [Featuers](https://github.com/ProjetoESE/Thoth/wiki/Featuers)   
+### [Documentation](https://github.com/ProjetoESE/Thoth/wiki/Documentation)
 ***
 
