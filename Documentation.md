@@ -37,7 +37,7 @@ Description
 **4. View**
 
 ### Entity-Relationship Diagram
-![Entity-Relationship Diagram](https://github.com/ProjetoESE/Thoth/blob/master/docs/database.png)
+![Entity-Relationship Diagram](https://github.com/ProjetoESE/Thoth/blob/master/docs/img-wiki/database.png)
 
 * **Table User:**
 * **Table Project:**
