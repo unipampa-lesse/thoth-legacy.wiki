@@ -1,0 +1,1 @@
+Defining a question and agreeing an objective method.
