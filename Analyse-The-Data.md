@@ -1,2 +1,0 @@
-# Thoth: Featuers
- Analyse and combine the data (using complex statistical methods) which give an overall result from all of the data. Once these stages are complete, the review may be published, disseminated and translated into practice after being adopted as evidence.
