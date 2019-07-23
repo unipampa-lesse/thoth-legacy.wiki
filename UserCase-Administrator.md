@@ -1,6 +1,5 @@
 # Thoth: Systematic Review Tool
 ## Administrator
-Some Markdown text with <span style="color:blue">some *blue* text</span>.
 ### UC 01
 |  Caso de Uso 	|  	|
 |:-----------------:	|---	|
