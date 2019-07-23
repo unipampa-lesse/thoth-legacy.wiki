@@ -5,7 +5,7 @@
 |  Caso de Uso 	| Criar uma conta no sistema|
 |:-----------------:	|---	|
 | Ator Principal 	|Usuário ainda não cadastrado|
-| Pré-Condições 	|Estar com a página de _Sing up_|
+| Pré-Condições 	|Estar com na página de _Sing up_|
 | Pós-Condições 	|Finalizar com o cadastro finalizado|
 | Fluxo Principal 	|**1.** Inseir o nome que será utilizado pelo usuário no campo referente ao nome|
 ||**2.** Inseir o email que será utilizado pelo usuário no campo referente ao email|
