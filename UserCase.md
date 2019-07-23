@@ -1,7 +1,5 @@
 # Thoth: Systematic Review Tool
 
-[Home](https://github.com/ProjetoESE/Thoth/wiki/Home) **>>>** [**User Case**](https://github.com/ProjetoESE/Thoth/wiki/UserCase)
-
 ## Users
 ![Types User of Thoth](https://github.com/ProjetoESE/Thoth/blob/master/docs/img-wiki/Users.png)
 ## User Cases per User
