@@ -1,5 +1,4 @@
 # Thoth: Systematic Review Tool
-[Home](https://github.com/ProjetoESE/Thoth/wiki/Home) **>>>** [User Case](https://github.com/ProjetoESE/Thoth/wiki/UserCase) **>>>** [**Researcher**](https://github.com/ProjetoESE/Thoth/wiki/UserCase-Administrator)
 ## Administrator
 Some Markdown text with <span style="color:blue">some *blue* text</span>.
 ### UC 01
