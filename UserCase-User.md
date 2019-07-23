@@ -1,5 +1,4 @@
 # Thoth: Systematic Review Tool
-[Home](https://github.com/ProjetoESE/Thoth/wiki/Home) **>>>** [User Case](https://github.com/ProjetoESE/Thoth/wiki/UserCase) **>>>** [**User**](https://github.com/ProjetoESE/Thoth/wiki/UserCase-User)
 ## User
 ### UC 01
 |  Caso de Uso 	|  	|
