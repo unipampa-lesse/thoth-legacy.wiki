@@ -1,77 +1,16 @@
 # Thoth: Systematic Review Tool
 ## Viewer
-### UC 01
-|  Caso de Uso 	|  	|
+### UC 10
+|  Caso de Uso 	| Visualizar Dados do Projeto|
 |:-----------------:	|---	|
-| Ator Principal 	|  	|
-| Pré-Condições 	|  	|
-| Pós-Condições 	|       |
-| Fluxo Principal 	|1|
-||2|
-||3|
-||4|
-||5|
+| Ator Principal 	|Visualizador|
+| Pré-Condições 	|Estar na página dos meus projetos|
+| Pós-Condições 	|Visualizar as informações do Porjeto|
+| Fluxo Principal 	|**1.** Encontrar o projeto desejado nos meus projetos|
+||**2.** Acionar o botão de _Open_|
+||**3.** Usuário direcionado para a página do projeto|
 |||
-| Fluxo Alternativo 	|1|
-||2|
-||3|
-||4|
-||5|
-|||
-| Fluxo de Execção 	|1|
-||2|
-||3|
-||4|
-||5|
+| Fluxo Alternativo 	|**Não possui fluxo alternativo**|
+| Fluxo de Execção 	|**Não possui fluxo de exeção**|
 
 ***
-
-### UC 02
-| Caso de Uso 	|  	|
-|:-----------------:	|---	|
-| Ator Principal 	|  	|
-| Pré-Condições 	|  	|
-| Pós-Condições 	|       |
-| Fluxo Principal 	|1|
-||2|
-||3|
-||4|
-||5|
-|||
-| Fluxo Alternativo 	|1|
-||2|
-||3|
-||4|
-||5|
-|||
-| Fluxo de Execção 	|1|
-||2|
-||3|
-||4|
-||5|
-
-***
-
-### UC 03
-| Caso de Uso 	|  	|
-|:-----------------:	|---	|
-| Ator Principal 	|  	|
-| Pré-Condições 	|  	|
-| Pós-Condições 	|       |
-| Fluxo Principal 	|1|
-||2|
-||3|
-||4|
-||5|
-|||
-| Fluxo Alternativo 	|1|
-||2|
-||3|
-||4|
-||5|
-|||
-| Fluxo de Execção 	|1|
-||2|
-||3|
-||4|
-||5|
