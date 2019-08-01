@@ -1,5 +1,6 @@
 # Thoth: Systematic Review Tool
 ## Viewer
+> Aqui será apresentado os casos de uso referente ao perfil de usuário User
 ### UC 10
 |  Caso de Uso 	| Visualizar Dados do Projeto|
 |:-----------------:	|---	|
