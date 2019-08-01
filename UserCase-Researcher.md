@@ -98,3 +98,48 @@
 | Fluxo de Execção 	|**Não possui fluxo de exeção**|
 
 ***
+
+### UC 18
+|  Caso de Uso 	| Visualizar Gráficos|
+|:-----------------:	|---	|
+| Ator Principal 	|Pesquisador|
+| Pré-Condições 	|Estar na página do projeto desejado|
+| Pós-Condições 	|Visualizar Dados|
+| Fluxo Principal 	|**1.** Acessar o botão do _Reporting_|
+||**2.** Escolher a aba que desaja visualizar os gráficos|
+||**3.** Visualizar gráficos da aba escolhida|
+|||
+| Fluxo Alternativo 	|**Não possui fluxo alternativo**|
+| Fluxo de Execção 	|**Não possui fluxo de exeção**|
+
+***
+
+### UC 19
+|  Caso de Uso 	| Exportar para Latex|
+|:-----------------:	|---	|
+| Ator Principal 	|Pesquisador|
+| Pré-Condições 	|Estar na página do projeto desejado|
+| Pós-Condições 	|Exportar dados do projeto|
+| Fluxo Principal 	|**1.** Acessar o botão do _Export_|
+||**2.** Escolher quais dados deseja exportar|
+||**3.** Acionar o botão _New Project in Overleaf_|
+|||
+| Fluxo Alternativo 	|**Não possui fluxo alternativo**|
+| Fluxo de Execção 	|**Não possui fluxo de exeção**|
+
+***
+
+### UC 20
+|  Caso de Uso 	| Exportar .bib do Projeto|
+|:-----------------:	|---	|
+| Ator Principal 	|Pesquisador|
+| Pré-Condições 	|Estar na página do projeto desejado|
+| Pós-Condições 	|Exportar dados do projeto|
+| Fluxo Principal 	|**1.** Acessar o botão do _Export_|
+||**2.** Escolher quais dados deseja exportar|
+||**3.** Acionar o botão _Download BibTex_|
+|||
+| Fluxo Alternativo 	|**Não possui fluxo alternativo**|
+| Fluxo de Execção 	|**Não possui fluxo de exeção**|
+
+***
