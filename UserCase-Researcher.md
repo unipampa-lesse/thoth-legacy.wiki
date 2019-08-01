@@ -64,3 +64,37 @@
 | Fluxo de Execção 	|**Não possui fluxo de exeção**|
 
 ***
+
+### UC 16
+|  Caso de Uso 	| Avaliar Estudo na Qualidade|
+|:-----------------:	|---	|
+| Ator Principal 	|Pesquisador|
+| Pré-Condições 	|Estar na página do projeto desejado|
+| Pós-Condições 	|Estudo Avaliado|
+| Fluxo Principal 	|**1.** Acessar o botão do _Conducting_|
+||**2.** Escolher a aba de _Quality Assessment_|
+||**3.** Escolher estudo a ser avaliado|
+||**4.** Visualizar informações do estudo|
+||**5.** Responder as questões de qualidade|
+|||
+| Fluxo Alternativo 	|**Não possui fluxo alternativo**|
+| Fluxo de Execção 	|**Não possui fluxo de exeção**|
+
+***
+
+### UC 17
+|  Caso de Uso 	| Responder Questão de Extração|
+|:-----------------:	|---	|
+| Ator Principal 	|Pesquisador|
+| Pré-Condições 	|Estar na página do projeto desejado|
+| Pós-Condições 	|Estudo Avaliado|
+| Fluxo Principal 	|**1.** Acessar o botão do _Conducting_|
+||**2.** Escolher a aba de _Data Extraction_|
+||**3.** Escolher estudo a ser avaliado|
+||**4.** Visualizar informações do estudo|
+||**5.** Responder as questões de extração|
+|||
+| Fluxo Alternativo 	|**Não possui fluxo alternativo**|
+| Fluxo de Execção 	|**Não possui fluxo de exeção**|
+
+***
