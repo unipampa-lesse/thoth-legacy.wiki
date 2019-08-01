@@ -58,6 +58,7 @@
 ||**2.** Escolher a aba de _Stuy Selection_|
 ||**3.** Escolher estudo a ser avaliado|
 ||**4.** Visualizar informações do estudo|
+||**5.** Aplicar os criterios de exclusão e inclusão|
 |||
 | Fluxo Alternativo 	|**Não possui fluxo alternativo**|
 | Fluxo de Execção 	|**Não possui fluxo de exeção**|
